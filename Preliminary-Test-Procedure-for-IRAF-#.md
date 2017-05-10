@@ -1,5 +1,6 @@
-# Preliminary Test Procedure for IRAF #
-## Taken from the file testproc.ps.Z ##
+Preliminary Test Procedure for IRAF
+
+This is taken from the file [testproc.ps.Z](http://iraf.noao.edu/iraf/ftp/iraf/docs/testproc.ps.Z).
 
 The following pages describe a short test procedure that sites can
 execute to test some basic image functions within IRAF for a new
@@ -40,7 +41,7 @@ di> bye
       dbms.       lists.      plot.       system.     
       images.     noao.       proto.      utilities.  
 ```
-An IRAF image exists in the "dev" directory. Lets make a copy of
+An IRAF image exists in the `dev$` directory. Lets make a copy of
 this image.
 
 ```
