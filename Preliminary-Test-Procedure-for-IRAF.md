@@ -1,5 +1,3 @@
-Preliminary Test Procedure for IRAF
-
 This is taken from the file [testproc.ps.Z](http://iraf.noao.edu/iraf/ftp/iraf/docs/testproc.ps.Z).
 
 The following pages describe a short test procedure that sites can
