@@ -6,7 +6,7 @@ The following pages describe a short test procedure that sites can execute to te
 
 We will assume that you have started IRAF and are residing in an empty directory from which you wish to work.
 
-All of the IRAF core packages are loaded when you log into IRAF. You can list wat packages are currently loaded by typing the word `package`. The following should be displayed, but the packages may not be listed in the same order:
+All of the IRAF core packages are loaded when you log into IRAF. You can list what packages are currently loaded by typing the word `package`. The following should be displayed, but the packages may not be listed in the same order:
 
 ```
 cl> package
