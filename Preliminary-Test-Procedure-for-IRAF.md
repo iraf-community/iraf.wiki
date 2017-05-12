@@ -1,12 +1,12 @@
-This is taken from the file [testproc.ps.Z](http://iraf.noao.edu/iraf/ftp/iraf/docs/testproc.ps.Z).
+This is taken from the file [testproc.ps.Z](http://iraf.noao.edu/iraf/ftp/iraf/docs/testproc.ps.Z) (IRAF Version V2.11, Jeannette Barnes, Central Computer Services, National Optical Astronomy Observatories, P.O. Box 26732, Tucson, AZ 85726, Revised September 23, 1997).
 
-The following pages describe a short test procedure that sites can
-execute to test some basic image functions within IRAF for a new
-installation.
+***
 
-All of the IRAF core packages are loaded when you log into
-IRAF. You can list wat packages are currently loaded by typing the
-word `package`. The following should be displayed:
+The following pages describe a short test procedure that sites can execute to test some basic image functions within IRAF for a new installation. This process will help verify that everything is working correctly and also help the rst time user gain familiarity with the system. The commands you need to type and the expected terminal output are given below. 
+
+We will assume that you have started IRAF and are residing in an empty directory from which you wish to work.
+
+All of the IRAF core packages are loaded when you log into IRAF. You can list wat packages are currently loaded by typing the word `package`. The following should be displayed, but the packages may not be listed in the same order:
 
 ```
 cl> package
@@ -27,9 +27,7 @@ cl> package
     images
 ```
 
-New packages can be loaded by simply typing the packages name. Not the
-change of the prompt. The last package loaded can be unloaded by
-typing `bye`.
+New packages can be loaded by simply typing the packages name. Not the change of the prompt. The last package loaded can be unloaded by typing `bye`. Try the following. Note that in our example the top level packages listed may be different than yours.
 
 ```
 cl> digiphot
@@ -39,8 +37,8 @@ di> bye
       dbms.       lists.      plot.       system.     
       images.     noao.       proto.      utilities.  
 ```
-An IRAF image exists in the `dev$` directory. Lets make a copy of
-this image.
+
+An IRAF image exists in the `dev$` directory. Lets make a copy of this image into the current working directory.
 
 ```
 cl> imcopy dev$pix image.short
@@ -98,13 +96,9 @@ HISTORY 'KPNO-IRAF'
 HISTORY '24-04-87'
 HISTORY 'KPNO-IRAF'           /
 ```
+Note that the pixels are short integers (=16 bits).
 
-It would be useful to generate two more copies of this image but with
-different pixel types - one with 32-bit floating point pixels (called
-reals) and one with 64-bit double precision floating point pixels
-(called double). Note that IRAF also supports other pixel data types -
-32-bit integers called long, 16-bit unsigned integers called ushort,
-and complex numbers. Execute the following:
+It would be useful to generate two more copies of this image but with different pixel types - one with 32-bit floating point pixels (called `real`s) and one with 64-bit double precision floating point pixels (called `double`). Note that IRAF also supports other pixel data types - 32-bit integers called `long`, 16-bit unsigned integers called `ushort`, and complex numbers. Execute the following:
 
 ```
 cl> imarith image.short / 1 image.real pixtype=r
@@ -115,6 +109,15 @@ image.real.fits[512,512][real]: m51  B  600s
 image.short.fits[512,512][short]: m51  B  600s
 ```
 
+Let's execute a couple of more tasks that will exercise some image operators. Typing
+
+```
+cl> minmax image.dbl,image.real,image.short
+image.dbl [77,4] -1. [348,189] 19936.
+image.real -1. 19936.
+image.short -1. 19936.
+```
+
 Now display a table with pixel values. __This doesn't work!__
 
 ```
@@ -122,8 +125,7 @@ cl> listpix image.short[300:305, 200:205] formats="%4s %4s" | table
 ERROR: singular matrix
 ```
 
-Now let's test the use of image sections. Type and observe the
-following terminal interactions:
+Now let's test the use of image sections. Type and observe the following terminal interactions:
 
 ```
 cl> imcopy image.real[200:300,200:300] image.sect
@@ -153,11 +155,13 @@ image.sect.fits[101,101][real]: m51  B  600s
 image.short.fits[512,512][short]: m51  B  600s
 ```
 
-Hopefully all went well to this point. Let's clean things up a
-bit.
+Hopefully all went well to this point. Let's clean things up a bit.
 
 ```
 cl> dir
 image.dbl.fits      image.real.fits     image.sect.fits     image.short.fits
 cl> imdelete image.*
 ```
+Remember that if you want to delete any images you just use the task `imdelete`. The task `delete` will delete your text files. If the wrong task is used to delete images a warning message is printed and no images are deleted.
+
+If discrepancies occur during any of these steps, please look at the examples closely. It might be advisable to backtrack a few steps and verify things again. If the discrepancies are repeatable there could indeed be a problem. Please document the discrepancy and feel free to contact us if some advice or help is needed (iraf@noao.edu).
