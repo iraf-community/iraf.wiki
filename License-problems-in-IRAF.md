@@ -13,7 +13,7 @@ It [seems](http://iraf.net/forum/viewtopic.php?forum=4&showtopic=1468264) that I
 # Copyright(c) 1986 Numerical Recipes Software.
 ```
 
-This looks however questionable here: First it says "use" and not "distribute" or "modify", which makes these files unsuitable for an Open Source project. It is also impossible to link these files with GPL code (like `math/slalib/`) and redistribute the binaries, as it is done in the binary distributions of IRAF 2.16.1.
+This looks however questionable here: First it says "used" and not "distribute" or "modify", which makes these files unsuitable for an Open Source project. It is also impossible to link these files with GPL code (like `math/slalib/`) and redistribute the binaries, as it is done in the binary distributions of IRAF 2.16.1.
 
 The following files are affected:
 
@@ -38,38 +38,38 @@ The following files are affected:
   - `GASDEV`:  normally distributed deviate of zero mean and unit var
 * [`noao/imred/ccdred/ccdtest/t_mkimage.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/noao/imred/ccdred/ccdtest/t_mkimage.x#L174-L204)
    - `MKSIGMA`: Sequence of random numbers of the specified sigma
-* [`sys/mwcs/mwlu.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/sys/mwcs/mwlu.x) _(no NR copyrigt statement)_
+* [`sys/mwcs/mwlu.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/sys/mwcs/mwlu.x) _(no NR copyright statement)_
   - `MW_LUDECOMPOSE`: LU decomposition of a square matrix
   - `MW_LUBACKSUB`: backsubstitution to solve a system
-* `pkg/utilities/nttools/stxtools/` _(no NR copyrigt statement)_
+* `pkg/utilities/nttools/stxtools/` _(no NR copyright statement)_
   - [`ludcmd.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/stxtools/ludcmd.x) `ludcmd`: lower-upper decomposition
   - [`ludcmp.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/stxtools/ludcmp.x) `ludcmp`: lower-upper decomposition
   - [`lubksd.f`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/stxtools/lubksd.f) `LUBKSD`: Solves a matrix equation AX = B
   - [`lubksb.f`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/stxtools/lubksb.f) `LUBKSB`: Solves a matrix equation AX = B
   - [`savgol.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/stxtools/savgol.x) `SAVGOL`:   Savitzky-Golay filtering
-* [`noao/astutil/asttools/asttimes.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/noao/astutil/asttools/asttimes.x) _(no NR copyrigt statement)_
+* [`noao/astutil/asttools/asttimes.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/noao/astutil/asttools/asttimes.x) _(no NR copyright statement)_
   - `AST_JULDAY_TO_DATE`: Convert Julian date to calendar date
-* `noao/digiphot/daophot/daolib/` _(no NR copyrigt statement)_
+* `noao/digiphot/daophot/daolib/` _(no NR copyright statement)_
   - [`daoran.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/noao/digiphot/daophot/daolib/daoran.x) `DAORAN`: random number generator RAN2
   - [`ran3.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/noao/digiphot/daophot/daolib/ran3.x) `RAN3`: uniform random deviate between 0.0 and 1.0
-* [`noao/imred/vtel/mrqmin.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/noao/imred/vtel/mrqmin.x) _(no NR copyrigt statement)_
+* [`noao/imred/vtel/mrqmin.x`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/noao/imred/vtel/mrqmin.x) _(no NR copyright statement)_
   - `MRQMIN`: Levenberg-Marquard nonlinear chi square minimization
   - `MRQCOF`: Evaluate linearized matrix coefficients
   - `GAUSSJ`: Linear equation solution by Gauss-Jordan elimination
   - `COVSRT`: Sort covariance matrix
-* `pkg/utilities/nttools/trebin/` _(no NR copyrigt statement)_
+* `pkg/utilities/nttools/trebin/` _(no NR copyright statement)_
   - [`tucspl.f`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/trebin/tucspl.f) `tucspl`: copied from Numerical Recipes SPLINE
   - [`tuispl.f`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/trebin/tuispl.f) `tuispl`: copied from Numerical Recipes SPLINT
   - [`tuiep3.f`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/trebin/tuiep3.f) `tuiep3`: copied from Numerical Recipes POLINT
   - [`tuhunt.f`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/pkg/utilities/nttools/trebin/tuhunt.f) `tuhunt`: copied from Numerical Recipes HUNT
- * [`vendor/cfitsio/eval.y`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/vendor/cfitsio/eval.y), [`vendor/cfitsio/eval_y.c`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/vendor/cfitsio/eval_y.c) _(no NR copyrigt statement)_
+ * [`vendor/cfitsio/eval.y`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/vendor/cfitsio/eval.y), [`vendor/cfitsio/eval_y.c`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/vendor/cfitsio/eval_y.c) _(no NR copyright statement)_
    - `gammln`: natural log of gamma function
    - `poidev`: Poisson deviates for a given mean
    - `gasdev`:  normally distributed deviate of zero mean and unit var
 
 This problem was reported as issue #21 and resolved in pull request #37 in the github repository iraf/iraf-v216, which is now removed.
 
-_**All Numerical Recipes code is removed and replaced by free code in the community edition of IRAF.**_
+_**All Numerical Recipes code is removed and replaced by free code in the community distribution of IRAF.**_
 
 # Code taken from the iraf64 project
 
@@ -93,4 +93,4 @@ So far, the following files are found to be affected:
 
 This was reported as issue #92 and resolved with pull request #125 in the github repository iraf/iraf-v216, which is now removed.
 
-_**The IRAF community edition correctly acknowledges the contributions of the IRAF64 project.**_
+_**The community distribution of IRAF correctly acknowledges the contributions of the IRAF64 project.**_
