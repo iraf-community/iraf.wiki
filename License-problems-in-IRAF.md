@@ -1,6 +1,6 @@
 # Numerical Recipes
 
-Up to version 2.16.1 (released 2012), IRAF contains a number of routines adopted from the book "Numerical Recipes in Fortran". The [FAQ of the NR book](http://www.nr.com/licenses/redistribute.html) about licensing says:
+Up to version 2.16.1 (released 2013), IRAF contains a number of routines adopted from the book "Numerical Recipes in Fortran". The [FAQ of the NR book](http://www.nr.com/licenses/redistribute.html) about licensing says:
 >*  [...] Can you include Numerical Recipes routines as part of that source code, including a notice that they are only allowed to be used with your application?
 >      -  Sorry, no. We never give permission for Numerical Recipes source code to be posted on any public server, or distributed with any freeware or shareware package [...]
 >* You want to translate some (or all) the Numerical Recipes routines to a different computer language, and then redistribute the resulting translations.
