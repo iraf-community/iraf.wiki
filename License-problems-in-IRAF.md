@@ -13,7 +13,7 @@ It [seems](http://iraf.net/forum/viewtopic.php?forum=4&showtopic=1468264) that I
 # Copyright(c) 1986 Numerical Recipes Software.
 ```
 
-This looks however questionable here: First it says "used" and not "distribute" or "modify", which makes these files unsuitable for an Open Source project. It is also impossible to link these files with GPL code (like `math/slalib/`) and redistribute the binaries, as it is done in the binary distributions of IRAF 2.16.1.
+This looks however questionable here: First it says "used" and not "distribute" or "modify", which makes these files unsuitable for an Open Source project. It is also impossible to link these files with [GPL](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) code (like `math/slalib/`) and redistribute the binaries, as it is done in the binary distributions of IRAF 2.16.1.
 
 The following files are affected:
 
