@@ -1,3 +1,5 @@
+# Numerical Recipes
+
 Up to version 2.16.1 (released 2012), IRAF contains a number of routines adopted from the book "Numerical Recipes in Fortran". The [FAQ of the NR book](http://www.nr.com/licenses/redistribute.html) about licensing says:
 >*  [...] Can you include Numerical Recipes routines as part of that source code, including a notice that they are only allowed to be used with your application?
 >      -  Sorry, no. We never give permission for Numerical Recipes source code to be posted on any public server, or distributed with any freeware or shareware package [...]
@@ -68,3 +70,27 @@ The following files are affected:
 This problem was reported as issue #21 and resolved in pull request #37 in the github repository iraf/iraf-v216, which is now removed.
 
 _**All Numerical Recipes code is removed and replaced by free code in the community edition of IRAF.**_
+
+# Code taken from the iraf64 project
+
+The IRAF versions with 64 bit support include code taken from the IRAF64 project, without acknowledging the author, and by violating the [license conditions](https://sourceforge.net/p/iraf64/code/HEAD/tree/trunk/src/LICENCE_IRAF64):
+```
+See COPYRIGHTS file for original IRAF.
+
+Do not remove CREDITS_IRAF64 and LICENCE_IRAF64 from IRAF package.
+
+Please display following message when starting IRAF shells;
+
+  This product includes results achieved by the IRAF64 project in 2006-
+  2009 directed by Chisato Yamauchi (C-SODA/ISAS/JAXA).
+```
+So far, the following files are found to be affected:
+
+* [`sys/osb/i32to64.c`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/sys/osb/i32to64.c)
+* [`sys/osb/i64to32.c`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/sys/osb/i64to32.c)
+* [`unix/as.linux64/zsvjmp.s`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/unix/as.linux64/zsvjmp.s)
+* [`unix/as.macintel/zsvjmp.s`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/unix/as.macintel/zsvjmp.s)
+
+This was reported as issue #92 and resolved with pull request #125 in the github repository iraf/iraf-v216, which is now removed.
+
+_**The IRAF community edition correctly acknowledges the contributions of the IRAF64 project.**_
