@@ -67,7 +67,7 @@ The following files are affected:
    - `poidev`: Poisson deviates for a given mean
    - `gasdev`:  normally distributed deviate of zero mean and unit var
 
-This problem was reported as issue #21 and resolved in pull request #37 in the github repository iraf/iraf-v216, which is now removed.
+This problem was reported as issue [#21](https://iraf-community.github.io/iraf-v216/issues/21) and resolved in pull request [#37](https://iraf-community.github.io/iraf-v216/issues/37) in the github repository iraf/iraf-v216.
 
 _**All Numerical Recipes code is removed and replaced by free code in the community distribution of IRAF.**_
 
@@ -91,6 +91,7 @@ So far, the following files are found to be affected:
 * [`unix/as.linux64/zsvjmp.s`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/unix/as.linux64/zsvjmp.s)
 * [`unix/as.macintel/zsvjmp.s`](https://github.com/iraf-community/iraf/blob/9590f45760a4791f3305407fb51c87f1282b32be/unix/as.macintel/zsvjmp.s)
 
-This was reported as issue #92 and resolved with pull request #125 in the github repository iraf/iraf-v216, which is now removed.
+This was reported as issue [#92](https://iraf-community.github.io/iraf-v216/issues/92) and resolved with pull request [#125](https://iraf-community.github.io/iraf-v216/issues/125) in the github repository iraf/iraf-v216.
+
 
 _**The community distribution of IRAF correctly acknowledges the contributions of the IRAF64 project.**_
